@@ -310,6 +310,29 @@ export const eventsData = [
 
 export const newsData = [
   {
+    id: "news-saludo-navideno",
+    title: "¡Felices Fiestas! - Saludo navideño del Laboratorio MADAR",
+    category: "Institucional",
+    date: "Diciembre, 2026",
+    author: "Dra. Karina Salvatierra (Directora)",
+    image: "/laboratorio_madar/saludo_navideno.jpeg",
+    excerpt: "Que la magia de estas fiestas renueve nuestras fuerzas, fortalezca nuestros lazos y nos inspire a seguir trabajando por la salud, el conocimiento y el bienestar de nuestra comunidad.",
+    content: `
+      <div style="text-align: center; margin-bottom: 2rem;">
+        <img src="/laboratorio_madar/saludo_navideno.jpeg" alt="Saludo Navideño Laboratorio MADAR BSL2 Plus" style="max-width: 100%; border-radius: 12px; box-shadow: 0 10px 25px rgba(0,0,0,0.5);" />
+      </div>
+      <p><strong>Estimada comunidad científica, académica y sociedad en general:</strong></p>
+      <p>Desde el <strong>Laboratorio de Biomedicina BSL 2+ MADAR</strong> de la Universidad Nacional de Misiones (UNaM), queremos hacer llegar nuestro más cálido saludo en estas fiestas de fin de año.</p>
+      <p><em>"Que la magia de estas fiestas renueve nuestras fuerzas, fortalezca nuestros lazos y nos inspire a seguir trabajando por la salud, el conocimiento y el bienestar de nuestra comunidad."</em></p>
+      <p>Agradecemos profundamente el compromiso de todos los investigadores, becarios, autoridades y colaboradores que hacen posible este espacio científico inédito en la región. ¡Feliz Navidad y Próspero Año Nuevo!</p>
+      <p style="text-align: right; margin-top: 2rem;">
+        <strong>Dra. Karina Salvatierra</strong><br/>
+        Directora - Laboratorio MADAR BSL 2+<br/>
+        Universidad Nacional de Misiones (UNaM)
+      </p>
+    `
+  },
+  {
     id: "news-1",
     title: "Madar, un laboratorio inédito en la región creado por una científica misionera",
     category: "Investigación",
